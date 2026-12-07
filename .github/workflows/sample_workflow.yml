@@ -7,8 +7,13 @@ jobs:
     runs-on:
       ubuntu-latest
     steps:
+      - uses:
+          actions/checkout@v4
       - run:
           echo "test job started."
+      - run:
+          python test.py
+                    
 
 
   build_job:
